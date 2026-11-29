@@ -64,8 +64,8 @@ Each day's solutions are organized into separate folders for easy navigation.
 
 | Day | Status |
 |---|---|
-| Day 001–Day 082 | Completed |
-| Day 083–Day 100 | In Progress |
+| Day 001–Day 084 | Completed |
+| Day 085–Day 100 | In Progress |
 
 *Update this tracker as you complete each day's problem.*
 
